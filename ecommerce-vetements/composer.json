@@ -1,0 +1,38 @@
+{
+  "name": "rochinel/ecommerce-vetements",
+  "description": "Plateforme e-commerce multi-boutiques de vêtements en PHP",
+  "type": "project",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Rochinel Lontchi",
+      "email": "lontchirochinel@gmail.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Core\\": "core/",
+      "App\\Controllers\\": "app/Controllers/",
+      "App\\Models\\": "app/Models/",
+      "App\\Helpers\\": "app/Helpers/",
+      "App\\Middleware\\": "app/Middleware/"
+    },
+    "files": [
+      "app/Helpers/helpers.php"
+    ]
+  },
+  "scripts": {
+    "post-install-cmd": [
+      "php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+    ],
+    "post-create-project-cmd": [
+      "php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+    ]
+  },
+  "config": {
+    "optimize-autoloader": true
+  }
+}

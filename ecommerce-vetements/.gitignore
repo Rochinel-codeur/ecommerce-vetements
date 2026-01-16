@@ -1,0 +1,46 @@
+# ============================================
+# DÉPENDANCES
+# ============================================
+/vendor/
+
+# ============================================
+# ENVIRONNEMENT
+# ============================================
+.env
+.env.local
+.env.*.local
+
+# ============================================
+# LOGS ET CACHE
+# ============================================
+/storage/logs/*
+!storage/logs/.gitkeep
+
+# ============================================
+# UPLOADS (garder la structure mais pas les fichiers)
+# ============================================
+/public/uploads/products/*
+/public/uploads/shops/*
+/public/uploads/users/*
+!public/uploads/.gitkeep
+!public/uploads/products/.gitkeep
+!public/uploads/shops/.gitkeep
+!public/uploads/users/.gitkeep
+
+# ============================================
+# IDE ET SYSTÈME
+# ============================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ============================================
+# DIVERS
+# ============================================
+*.bak
+*.sql
+*.log
